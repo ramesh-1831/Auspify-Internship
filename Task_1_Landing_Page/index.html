@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TechNova - Digital Solutions</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Tech<span>Nova</span></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">WELCOME TO TECHNOVA</p>
+
+            <h1>Build Your Future With
+                <span>Digital Innovation</span>
+            </h1>
+
+            <p class="hero-text">
+                We create modern digital experiences
+                that help businesses grow, innovate
+                and succeed in the digital world.
+            </p>
+
+            <a href="#services" class="btn">Explore Services</a>
+        </div>
+
+        <div class="hero-image">
+            <div class="image-card">
+                <span>💻</span>
+                <h3>Creative Technology</h3>
+                <p>Ideas into reality.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+
+        <div class="section-heading">
+            <p class="tagline">WHAT WE OFFER</p>
+            <h2>Our Services</h2>
+            <p>Solutions designed to help you grow.</p>
+        </div>
+
+        <div class="service-container">
+
+            <div class="service-card">
+                <div class="service-icon">🌐</div>
+                <h3>Web Development</h3>
+                <p>
+                    Build modern, responsive and
+                    user-friendly websites.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🎨</div>
+                <h3>UI/UX Design</h3>
+                <p>
+                    Create beautiful designs and
+                    improve user experiences.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">📱</div>
+                <h3>Digital Solutions</h3>
+                <p>
+                    Develop smart digital solutions
+                    for modern businesses.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+
+        <div class="about-content">
+            <p class="tagline">ABOUT US</p>
+
+            <h2>Turning Ideas Into Digital Reality</h2>
+
+            <p>
+                TechNova is a creative digital solutions
+                platform focused on building modern
+                websites and innovative digital experiences.
+                Our goal is to combine creativity and
+                technology to make a difference.
+            </p>
+
+            <a href="#contact" class="btn">Contact Us</a>
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+
+        <div class="section-heading">
+            <p class="tagline">GET IN TOUCH</p>
+            <h2>Let's Work Together</h2>
+            <p>Have a project in mind? Send us a message.</p>
+        </div>
+
+        <form id="contactForm">
+
+            <input type="text" id="name" placeholder="Your Name" required>
+
+            <input type="email" id="email" placeholder="Your Email" required>
+
+            <textarea id="message" placeholder="Your Message" required></textarea>
+
+            <button type="submit" class="btn">
+                Send Message
+            </button>
+
+            <p id="formMessage" aria-live="polite"></p>
+
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h3>TechNova</h3>
+        <p>Creating a better digital future.</p>
+        <p>© 2026 TechNova. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
